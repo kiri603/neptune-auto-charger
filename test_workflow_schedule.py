@@ -15,7 +15,7 @@ class WorkflowScheduleTest(unittest.TestCase):
             "47 20 * * *",
             "17 21 * * *",
             "47 21 * * *",
-            "7 22 * * *",
+            "8 22 * * *",
         }
 
         self.assertEqual(content.count("    - cron:"), 8)
